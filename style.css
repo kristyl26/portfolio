@@ -1,14 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 html, body {
     background-color: #f8fafc !important;
     color: #172033;
-    margin: 0;
+    width: 100%;
     min-height: 100%;
+    overflow-x: hidden;
+    background-color: #f8fafc;
+    color: #172033;
 }
 
-body {
+/*body {
     min-height: 100vh;
-}
+}*/
 
 h1 {
     color: blue;
@@ -25,7 +33,7 @@ p {
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    box-sizing: border-box;
+    max-width: 100%;
 }
 
 .navbar .logo {
