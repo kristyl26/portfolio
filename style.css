@@ -74,9 +74,15 @@ p {
 }
 
 footer {
-    background: red !important;
-    color: white !important;
+    background-color: #172033;
+    color: white;
     padding: 25px;
     text-align: center;
+    width: 100%;
     min-height: 100px;
+}
+
+footer p {
+    color: white;
+    margin: 0;
 }
