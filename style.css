@@ -1,22 +1,31 @@
-body {
-    background-color: #f8fafc;
+
+html, body {
+    background-color: #f8fafc !important;
     color: #172033;
-  }
-  h1 {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+}
+
+h1 {
     color: blue;
-  }
-  p {
+}
+
+p {
     color: red;
-  }
+}
 
-
-  .navbar {
+.navbar {
     background-color: #172033;
     padding: 18px 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
+    box-sizing: border-box;
 }
 
 .navbar .logo {
