@@ -126,6 +126,11 @@ footer p {
   .footer-links a:hover {
     color: powderblue;
   }
+
+  .footer-text {
+    color:white;
+    font-size: 100px;
+  }
   
   footer p {
     font-size: 15px;
