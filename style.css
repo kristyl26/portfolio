@@ -76,13 +76,29 @@ p {
 footer {
     background-color: #172033;
     color: white;
-    padding: 25px;
     text-align: center;
     width: 100%;
     min-height: 100px;
+    padding: 50px 60px;
 }
 
 footer p {
     color: white;
     margin: 0;
 }
+
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 45px;
+  }
+  
+  
+  
