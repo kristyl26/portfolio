@@ -88,5 +88,17 @@ footer p {
 }
 
 
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+  }
+  
   
   
