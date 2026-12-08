@@ -88,19 +88,5 @@ footer p {
 }
 
 
-.footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: white;
-  }
-  
-  .footer-links {
-    display: flex;
-    flex-direction: row;
-    gap: 45px;
-    color: white;
-  }
-  
   
   
